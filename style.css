@@ -1,0 +1,170 @@
+body {
+
+    background-image: url("sl_0210121_40570_43.jpg");
+    background-size: cover;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+    border: 2px solid gray;
+    border-radius: 12px;
+    margin: 20px 30px;
+    height: 90vh;
+}
+
+.navbar {
+    margin-top: 20px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 70px;
+    margin-left: 20px;
+    padding: 10px 20px;
+    color: white;
+    font-weight: bold;
+
+}
+
+a:hover {
+    background-color: greenyellow;
+    border-radius: 22px;
+    color: gray;
+}
+
+.home {
+    color: greenyellow;
+}
+
+.home:hover {
+    color: gray;
+}
+
+.hire {
+    border: none;
+    border-radius: 22px;
+    padding: 10px 18px;
+    font-size: 16px;
+    background-color: greenyellow;
+    color: black;
+}
+
+.hire:hover {
+    background-color: rgb(134, 208, 22);
+}
+
+.info {
+    margin-top: 60px;
+    color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+
+.info p {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.info h1 {
+    font-size: 38px;
+    color: greenyellow;
+    width: 360px;
+}
+
+.info h1:hover {
+    color: greenyellow;
+    text-shadow: 2px 2px 4px white;
+}
+
+
+.resume-btn {
+    border: 2px solid gray;
+    border-radius: 4px;
+    padding: 10px 20px;
+    color: greenyellow;
+    background: none;
+    font-size: 14px;
+    margin-left: 20px;
+}
+
+.resume-btn:hover {
+    background-color: white;
+    color: rgb(51, 214, 11);
+    border: 2px solid gray;
+    border-radius: 4px;
+}
+
+.section h1 {
+    font-size: 35px;
+    color: greenyellow;
+}
+
+.section {
+    border: 2px solid gray;
+    border-radius: 12px;
+    margin: 20px 30px;
+    height: 90vh;
+    color: white;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+.section p {
+    font-size: 22px;
+}
+
+#about i {
+    font-weight: bold;
+}
+
+#projects p {
+    font-size: 19px;
+}
+
+#projects h2 {
+    color: lightcoral;
+}
+
+.skill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+
+.skill {
+    height: 170px;
+    width: 170px;
+    background-color: rgb(50, 72, 86);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skill:hover {
+    box-shadow: 3px 6px 7px white;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    padding: 15px;
+    margin-top: 10px 0;
+}
+
+.icons {
+    margin: 20px 0;
+}
